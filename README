@@ -125,7 +125,8 @@ development activity. rrpack, sgee, som, and tpr currently have no verified
 maintainer GitHub/GitLab repository recorded here, so those badges are omitted.
 
 The old CV's six missing packages have been added: subsampling, fgof, rbugs,
-spice (formerly fcstat), grasps, and ionet. fgof and rbugs link to CRAN archives.
+spice (formerly fcstat), grasps, and ionet. fgof links to its active CRAN page;
+rbugs links to the CRAN archive.
 spice uses its current name and GitHub repository; the website retains the old
 fcstat anchor for existing links.
 The two existing website packages absent from the old CV, jds.rmd and rrpack,

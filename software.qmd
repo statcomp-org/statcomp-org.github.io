@@ -18,7 +18,7 @@ and download badges are shown for packages currently on CRAN.
 | [dacc](#dacc) | [CRAN][dacc-cran] | [![dacc-version]][dacc-cran] | ![dacc-log] |
 | [dynsurv](#dynsurv) | [CRAN][dynsurv-cran] | [![dynsurv-version]][dynsurv-cran] | ![dynsurv-log] |
 | [eva](#eva) | [CRAN][eva-cran] | [![eva-version]][eva-cran] | ![eva-log] |
-| [fgof](#fgof) | [CRAN archive](https://cran.r-project.org/src/contrib/Archive/fgof/) | Archived | N/A |
+| [fgof](#fgof) | [CRAN][fgof-cran] | [![fgof-version]][fgof-cran] | ![fgof-log] |
 | [geepack](#geepack) | [CRAN][geepack-cran] | [![geepack-version]][geepack-cran] | ![geepack-log] |
 | [grasps](#grasps) | [CRAN][grasps-cran] | [![grasps-version]][grasps-cran] | ![grasps-log] |
 | [ibist](#ibist) | [CRAN][ibist-cran] | [![ibist-version]][ibist-cran] | ![ibist-log] |
@@ -262,11 +262,9 @@ Package page: [CRAN][eva-cran].
 
 <!-- cv-authors: Kojadinovic, I. and Yan, J -->
 
-<!-- cv-url: https://cran.r-project.org/src/contrib/Archive/fgof/ -->
+Fast goodness-of-fit tests.
 
-Fast goodness-of-fit tests. The package is archived on CRAN.
-
-Package page: [CRAN archive](https://cran.r-project.org/src/contrib/Archive/fgof/).
+Package page: [CRAN][fgof-cran].
 
 ---
 
@@ -900,6 +898,10 @@ Package page: [CRAN][wdnet-cran].
 
 [gpl-badge]: https://img.shields.io/badge/License-GPL-blue.svg
 [jds-url]: https://jds-online.org
+
+[fgof-cran]: https://CRAN.R-project.org/package=fgof
+[fgof-version]: https://www.r-pkg.org/badges/version-last-release/fgof
+[fgof-log]: https://cranlogs.r-pkg.org/badges/grand-total/fgof
 
 [subsampling-cran]: https://CRAN.R-project.org/package=subsampling
 [subsampling-version]: https://www.r-pkg.org/badges/version-last-release/subsampling
